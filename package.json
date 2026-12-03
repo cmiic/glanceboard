@@ -37,7 +37,7 @@
     "@eslint/js": "10.0.1",
     "@wxt-dev/module-vue": "1.0.3",
     "eslint": "10.16.0",
-    "eslint-plugin-vue": "10.12.1",
+    "eslint-plugin-vue": "10.13.0",
     "globals": "17.14.0",
     "linkedom": "0.18.15",
     "markdownlint-cli2": "0.24.2",
