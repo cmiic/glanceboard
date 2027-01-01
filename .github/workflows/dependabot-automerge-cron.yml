@@ -5,7 +5,7 @@ on:
     # Once a day, one hour after Dependabot (22:00 UTC, see dependabot.yml), so
     # that pull requests from the day before have just passed the one-day
     # quarantine
-    - cron: '0 23 * * *'
+    - cron: '5 23 * * *'
   workflow_dispatch: {}
 
 permissions:
